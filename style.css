@@ -11,8 +11,8 @@
 
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: #F1F5F9;
-  color: #1E293B;
+  background: #ecdfa6;
+  color: #524d2b;
   padding: 24px 16px;
   line-height: 1.6;
 }
@@ -45,33 +45,33 @@ body {
 /* ---------- เพิ่มนักศึกษา ---------- */
 
 .add-section {
-  background: #fff;
+  background: #ffffff;
   padding: 16px 24px;
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  border-bottom: 1px solid #E2E8F0;
+  border-bottom: 1px solid #f0ede2;
 }
 
 .add-section input {
   flex: 1;
   min-width: 140px;
   padding: 10px 12px;
-  border: 1px solid #CBD5E1;
+  border: 1px solid #e1dbcb;
   border-radius: 6px;
   font-size: 15px;
   font-family: inherit;
 }
 
 .add-section input:focus {
-  outline: 2px solid #1E40AF;
+  outline: 2px solid #ffeaa3;
   outline-offset: -1px;
-  border-color: #1E40AF;
+  border-color: #f3c76f;
 }
 
 .add-btn {
   padding: 10px 24px;
-  background: #0F766E;
+  background: #76570f;
   color: #fff;
   border: none;
   border-radius: 6px;
@@ -81,7 +81,7 @@ body {
 }
 
 .add-btn:hover {
-  background: #115E59;
+  background: #5e4b11;
 }
 
 /* ---------- ปุ่ม Sort ---------- */
@@ -89,14 +89,14 @@ body {
 .sort-section {
   background: #fff;
   padding: 16px 24px;
-  border-bottom: 1px solid #E2E8F0;
+  border-bottom: 1px solid #f0ece2;
 }
 
 .sort-label {
   display: block;
   font-size: 13px;
   font-weight: 600;
-  color: #64748B;
+  color: #8b7b64;
   margin-bottom: 8px;
 }
 
@@ -108,9 +108,9 @@ body {
 
 .sort-buttons button {
   padding: 8px 16px;
-  background: #EFF6FF;
-  color: #1E40AF;
-  border: 1px solid #BFDBFE;
+  background: #fffcef;
+  color: #af7f1e;
+  border: 1px solid #fef8bf;
   border-radius: 6px;
   font-size: 14px;
   font-family: inherit;
@@ -118,27 +118,27 @@ body {
 }
 
 .sort-buttons button:hover {
-  background: #1E40AF;
+  background: #af8b1e;
   color: #fff;
-  border-color: #1E40AF;
+  border-color: #af7f1e;
 }
 
 /* ---------- แถบสถานะ ---------- */
 
 .status-bar {
-  background: #F0FDFA;
+  background: #fdfbf0;
   padding: 10px 24px;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
   font-size: 14px;
-  color: #0F766E;
-  border-bottom: 1px solid #CCFBF1;
+  color: #76540f;
+  border-bottom: 1px solid #fbf3cc;
 }
 
 .status-bar strong {
-  color: #115E59;
+  color: #5e5a11;
 }
 
 /* ---------- รายชื่อ ---------- */
@@ -155,7 +155,7 @@ body {
   align-items: center;
   gap: 14px;
   padding: 12px 24px;
-  border-bottom: 1px solid #F1F5F9;
+  border-bottom: 1px solid #f9f8f1;
 }
 
 .student-item:last-child {
@@ -166,7 +166,7 @@ body {
   width: 26px;
   height: 26px;
   flex-shrink: 0;
-  background: #EFF6FF;
+  background: #fffaef;
   color: #efcc05;
   border-radius: 50%;
   display: flex;
@@ -193,8 +193,8 @@ body {
 .student-gpa {
   font-family: 'Courier New', monospace;
   font-size: 14px;
-  color: #25a59a;
-  background: #F0FDFA;
+  color: #a58725;
+  background: #fdf9f0;
   padding: 2px 10px;
   border-radius: 4px;
 }
@@ -202,8 +202,8 @@ body {
 .delete-btn {
   padding: 6px 14px;
   background: #fff;
-  color: #DC2626;
-  border: 1px solid #FECACA;
+  color: #dc9c26;
+  border: 1px solid #fef3ca;
   border-radius: 6px;
   font-size: 13px;
   font-family: inherit;
@@ -211,13 +211,13 @@ body {
 }
 
 .delete-btn:hover {
-  background: #DC2626;
-  color: #fff;
-  border-color: #DC2626;
+  background: #ffc935;
+  color: #ffe4b7;
+  border-color: #ffce0c;
 }
 
 .empty-message {
   text-align: center;
-  color: #94A3B8;
+  color: #b8b194;
   padding: 28px 16px;
 }
